@@ -1,3 +1,8 @@
+
+let isLogin = localStorage.getItem("isLogin");
+if(isLogin === "true"){
+  window.location.href = "./admin.html"
+}
 //****************************** REGISTER 2 ******************************//
 let registerBtn2 = document.getElementById("registerBtn2");
 if (registerBtn2) {
@@ -12,14 +17,14 @@ if (registerBtn2) {
     console.log(users);
     let exists = users.some((u) => u.userName === reUserName);
     if (exists) {
-      alert("Username already exists!");
+      alert("Tài khoản đã tồn tại");
       return;
     }
-    if (reUserName === "" || rePasword === "" || rePasword2 === "") {
-      alert("Ban chua nhap thong tin");
+    if (reUserName === "" || rePasword === "" ) {
+      alert("Bạn chưa nhập thông tin");
       return;
     } else if (rePasword !== rePasword2) {
-      alert("Hai mat khau khong giong nhau");
+      alert("Hai mật khẩu không giống nhau");
       return;
     }
 
@@ -31,7 +36,7 @@ if (registerBtn2) {
     // Luu vao danh sach
     users.push(newUser);
     localStorage.setItem("users", JSON.stringify(users));
-    alert("Register successfully");
+    alert("Đăng ký thành công");
     setTimeout(function () {
       window.location.href = "./index.html";
     }, 500);
@@ -39,6 +44,7 @@ if (registerBtn2) {
 }
 //****************************** LOGIN ******************************//
 let loginBtn = document.getElementById("loginBtn");
+
 if (loginBtn) {
   loginBtn.addEventListener("click", function () {
      
@@ -50,12 +56,15 @@ if (loginBtn) {
     );
     if (login) {
       localStorage.setItem("isLogin","true");
-      alert("You have already login successfully");
+      alert("Bạn đã đăng nhập thành công");
       setTimeout(() => {
         window.location.href = "./admin.html";
       }, 300);
-    }else{
-      alert("Wrong password or account");
+    }else if(userName == "" || password == ""){
+      alert("Bạn chưa nhập thông tin đăng nhập!");
+    }
+    else{
+      alert("Sai tài khoản mật khẩu");
     }
   });
 }
