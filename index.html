@@ -10,50 +10,24 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300˝;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/style.css" />
     <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
     <title>Document</title>
   </head>
   <body>
     <header class="header">
-      <div class="main-content">
-        <div class="body">
-          <!-- Logo -->
-          <a href="#"><img src="./IMG/Lesson. (1).svg" alt="" class="logo" /></a>
-          <!-- Navigation -->
-          <nav>
-            <li><a class="active" href="#">Home</a></li>
-            <li><a href="#">Courses</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">Reviews</a></li>
-            <a class="btn btn-sign-up" href="#">Sign Up</a>
-          </nav>
+      <section class="login-section">
+        <div class="main-content">
+          <h1>Login</h1>
+          <span>User Name</span>
+          <input type="text" id="userName" />
+          <span>Password</span>
+          <input type="password" name="" id="password" />
+          <button id="loginBtn">Login</button>
+          <button id="registerBtn">Register</button>
         </div>
-      </div>
-      <div class="nav-body">
-        <img src="./IMG/guy-lesson 1.png" alt="" />
-        <div class="content-container">
-          <h1 class="content-header">
-            Learn without limits and spread knowledge.
-          </h1>
-          <p class="content-content">
-            Build new skills for that “this is my year” feeling with courses,
-            certificates, and degrees from world-class universities and
-            companies.
-          </p>
-          <div class="content-couses">
-            <a href="#">See Courses</a>
-            <a href="#">Watch Video</a>
-          </div>
-          <div class="content-footer">
-            <h2>Recent engagement</h2>
-            <img src="./IMG/50K Students.png" alt="" /><img
-              src="./IMG/70+ Courses.png"
-              alt=""
-            />
-          </div>
-        </div>
-      </div>
+      </section>
     </header>
   </body>
+  <script src="./js/auth.js"></script>
 </html>
